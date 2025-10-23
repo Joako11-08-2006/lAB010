@@ -1,0 +1,13 @@
+# Android/Gradle ignores
+.gradle/
+/local.properties
+/.idea/
+/app/build/
+/build/
+/.vscode/
+*.iml
+*.hprof
+
+# OS
+.DS_Store
+Thumbs.db
